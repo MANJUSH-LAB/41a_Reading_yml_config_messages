@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: 41a_Reading_yml_config_messages
+server:
+  port: 8081
+
+demo:
+ properties:
+    goodMorningMsg: Hai Good Morning...,how are you?
+    greetMsg: good morning
+    thankMsg: Thank you..
+    happyMsg: Happy Happy....From AppConstance1
+    alertMsg: alert EveryTime..From AppConstance2 bestPrectice
